@@ -1,3 +1,4 @@
+# Expense tracker application
 def add_transaction(ledger, ttype, raw_amount, description):
     description = description.strip()
     if not description:
